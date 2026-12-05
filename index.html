@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ücretsiz tarayıcı oyunlarını tek yerde keşfet ve oyna.">
+  <meta name="theme-color" content="#101522">
+  <title>OyunDurağı — Ücretsiz Tarayıcı Oyunları</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="OyunDurağı ana sayfa"><span class="brand-mark">▶</span> Oyun<span>Durağı</span></a>
+    <nav aria-label="Ana menü">
+      <a href="#oyunlar">Oyunlar</a>
+      <a href="#kategoriler">Kategoriler</a>
+    </nav>
+    <label class="search-wrap">
+      <span aria-hidden="true">⌕</span>
+      <input id="search" type="search" placeholder="Oyun ara..." autocomplete="off">
+    </label>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">OYUNUN ADRESİ</p>
+        <h1>Sevdiğin oyunu<br><span>hemen oyna.</span></h1>
+        <p>Ücretsiz tarayıcı oyunlarını keşfet. İndirmen gerekmez.</p>
+        <a class="primary-btn" href="#oyunlar">Oyunları keşfet <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="game-tile tile-one">🏎️</div>
+        <div class="game-tile tile-two">⚽</div>
+        <div class="game-tile tile-three">🧩</div>
+        <div class="game-tile tile-four">🚀</div>
+        <div class="hero-glow"></div>
+      </div>
+    </section>
+
+    <section id="kategoriler" class="category-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">KEŞFET</p><h2>Kategoriler</h2></div>
+      </div>
+      <div id="category-list" class="category-list">
+        <button class="category-chip active" data-category="Tümü">🎮 Tümü</button>
+        <button class="category-chip" data-category="IO">🌐 IO</button>
+        <button class="category-chip" data-category="Futbol">⚽ Futbol</button>
+        <button class="category-chip" data-category="Yarış">🏎️ Yarış</button>
+        <button class="category-chip" data-category="Savaş">🎯 Savaş</button>
+        <button class="category-chip" data-category="Bulmaca">🧩 Bulmaca</button>
+        <button class="category-chip" data-category="Simülasyon">🚜 Simülasyon</button>
+      </div>
+    </section>
+
+    <section id="oyunlar" class="games-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">OYUN KÜTÜPHANESİ</p><h2>Popüler oyunlar</h2></div>
+        <span id="result-count" class="result-count">0 oyun</span>
+      </div>
+      <div id="games-grid" class="games-grid"></div>
+      <p id="empty-state" class="empty-state" hidden>Bu aramada oyun bulunamadı.</p>
+    </section>
+
+    <section class="notice">
+      <span class="notice-icon">ℹ</span>
+      <div><strong>Oyunlar yakında burada!</strong><p>Yalnızca yayınlama veya iframe ile gömme izni alınmış oyunları ekleyeceğiz. Böylece oyunlar bu sayfanın içinde açılacak.</p></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="./"><span class="brand-mark">▶</span> Oyun<span>Durağı</span></a><p>© <span id="year"></span> OyunDurağı · Ücretsiz tarayıcı oyunları</p></footer>
+
+  <dialog id="game-dialog" class="game-dialog">
+    <div class="dialog-head"><div><p class="eyebrow">ŞİMDİ OYNUYORSUN</p><h2 id="dialog-title">Oyun</h2></div><button id="close-dialog" class="close-btn" aria-label="Kapat">✕</button></div>
+    <div id="game-frame-wrap" class="game-frame-wrap">
+      <div class="game-placeholder"><div class="placeholder-icon">🎮</div><h3>Bu oyun henüz eklenmedi</h3><p>Bu alana, yayınlama izni alınmış oyunun güvenli gömme bağlantısı eklenecek.</p></div>
+    </div>
+    <p class="dialog-note">Oyun açılmıyorsa tarayıcının üçüncü taraf içerik ayarlarını kontrol et.</p>
+  </dialog>
+  <script src="games.js"></script>
+</body>
+</html>
